@@ -1,0 +1,24 @@
+:root{
+    --brand-clr:rgb(61, 61, 158);
+    --base-clr:#edf0f5;
+    --headerp-clr:white;
+    --border-clr:#222;
+    --bodyh2-clr:#1a3868;
+    --headerbtn-clr:rgb(117, 117, 236);
+    --formlabel-clr:#3b5998;
+    --signupbtn-clr:#5b9e45;
+    color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --brand-clr:#111827;
+    --base-clr:#0f172a;
+    --headerp-clr:#e2e8f0;
+    --border-clr:#475569;
+    --bodyh2-clr:#93c5fd;
+    --headerbtn-clr:#6366f1;
+    --formlabel-clr:#93c5fd;
+    --signupbtn-clr:#16a34a;
+    color-scheme: dark;
+  }
+}

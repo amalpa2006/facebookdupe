@@ -1,4 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Ruda:wght@900&display=swap');
+
 *{
      box-sizing: border-box;
             margin: 0;
@@ -8,11 +9,11 @@ a{
     text-decoration: none;
 }
 body{
-    background-color: #edf0f5;
+    background-color:var(--base-clr);
     font-family: Arial, Helvetica, sans-serif;
 }
 header{
-    background-color: rgb(61, 61, 158);
+    background-color: var(--bodyh2-clr);
     height: 115px;
     display: flex;
     justify-content: space-between;
@@ -24,7 +25,7 @@ header{
     font-optical-sizing: auto;
     font-weight: 900;
     font-style: normal;
-    color: white;
+    color:var(--headerp-clr);
 }
 .login{
     display: flex;
@@ -32,7 +33,7 @@ header{
     gap: 15px;
 }
 .login label{
-    color: white;
+    color: var(--headerp-clr);
     font-size: 13px;
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
     margin-left:55px;
@@ -40,14 +41,14 @@ header{
 .login input{
     padding: 8px;
     margin-top: 8px;
-    border: 1px solid #222;
+    border: 1px solid var(--border-clr);
     border-radius: 10px;
 }
 .login button{
-    background-color: rgb(117, 117, 236);
-    color: white;
+    background-color:var(--headerbtn-clr);
+    color: var(--headerp-clr);
     padding: 8px 15px;
-    border: 1px solid #222;
+    border: 1px solid var(--headerbtn-clr);
     cursor: pointer;
     font-size: 15px;
     border-radius: 10px;
@@ -65,7 +66,7 @@ main{
     width: 55%;
 }
 .left h2{
-    color: #1a3868;
+    color: var(--bodyh2-clr);
     font-size: 27px;
     line-height: 1.5;
 }
@@ -85,11 +86,11 @@ main{
 }
 .right h2{
     font-size: 36px;
-    color:#1a3868;
+    color:var(--bodyh2-clr);
 }
 main .right p{
     margin: 10px 0 25px;
-    color: #1a3868;
+    color: var(--bodyh2-clr);
     font-size: 22px;
     margin-top: 10px;
     margin-bottom: 25px;
@@ -102,7 +103,7 @@ main .right p{
 .form-grp label{
     width: 140px;
     font-size: 14px;
-    color: #3b5998;
+    color: var(--formlabel-clr);
 }
 .form-grp input{
     width: 100%;
@@ -114,8 +115,8 @@ main .right p{
     padding: 8px;
 }
 .signup{
-    background-color: #5b9e45;
-    color: white;
+    background-color:var(--signupbtn-clr);
+    color: var(--headerp-clr);
     border: none;
     padding: 10px 25px;
     font-size: 17px;
@@ -131,10 +132,158 @@ main .right p{
 
 .right h4{
     text-align: center;
-    color: #3b5998;
+    color: var(--formlabel-clr);
 }
 .bday{
-    color: #3b5998;
+    color: var(--formlabel-clr);
     font-size: 14px;
     text-align: left;
+}
+
+/* Tablet responsive */
+@media (max-width: 1024px) {
+
+    header {
+        padding: 25px;
+    }
+
+    main {
+        padding: 40px 25px;
+        gap: 25px;
+    }
+
+    .left {
+        width: 50%;
+    }
+
+    .right {
+        width: 50%;
+    }
+
+    .left h2 {
+        font-size: 23px;
+    }
+
+    .right h2 {
+        font-size: 30px;
+    }
+
+    main .right p {
+        font-size: 18px;
+    }
+
+    .login label {
+        margin-left: 10px;
+    }
+}
+@media (max-width: 768px) {
+
+    header {
+        height: auto;
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .logo {
+        font-size: 25px;
+    }
+
+    .login {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .login label {
+        margin-left: 0;
+    }
+
+    main {
+        flex-direction: column;
+        padding: 30px 20px;
+        gap: 35px;
+    }
+
+    .left,
+    .right {
+        width: 100%;
+    }
+
+    .left h2 {
+        font-size: 21px;
+        text-align: center;
+    }
+
+    .map {
+        margin-top: 20px;
+    }
+
+    .right h2 {
+        font-size: 28px;
+        text-align: center;
+    }
+
+    main .right p {
+        font-size: 17px;
+        text-align: center;
+    }
+
+    .form-grp {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 7px;
+    }
+
+    .form-grp label {
+        width: 100%;
+    }
+
+    .form-grp input {
+        width: 100%;
+    }
+
+    .signup {
+        margin: 15px auto;
+        display: block;
+    }
+}
+@media (max-width: 480px) {
+
+    header {
+        padding: 15px;
+    }
+
+    .login {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .login label {
+        width: 100%;
+    }
+
+    .login input {
+        width: 100%;
+    }
+
+    .login button {
+        width: 100%;
+    }
+
+    main {
+        padding: 25px 15px;
+    }
+
+    .left h2 {
+        font-size: 18px;
+    }
+
+    .right h2 {
+        font-size: 25px;
+    }
+
+    main .right p {
+        font-size: 15px;
+    }
 }
